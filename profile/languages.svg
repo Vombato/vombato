@@ -15,7 +15,7 @@
        nobody. Delete this comment if you would rather not be counted; the card is
        identical without it, and I will only be a little sad about it :( -->
   <title id="titleId">Vombato&#39;s languages</title>
-  <desc id="descId">JSON: 49.8%, Python: 15.7%, SQL: 10.6%, JavaScript: 5.4%, TypeScript: 5.4%, Markdown: 4.3%, Other: 8.8%. calculated analyzing all 1161 pull requests</desc>
+  <desc id="descId">JSON: 49.8%, Python: 15.7%, SQL: 10.6%, JavaScript: 5.4%, TypeScript: 5.4%, Markdown: 4.3%, Other: 8.8%. calculated analyzing all 1162 pull requests</desc>
   <style>
     :root {
       --bg: #ffffff;
@@ -101,6 +101,6 @@
         <text class="share" x="199.5" y="11" text-anchor="end">8.8%</text>
       </g>
     </g>
-    <text class="note" x="0" y="100">calculated analyzing all 1161 pull requests</text>
+    <text class="note" x="0" y="100">calculated analyzing all 1162 pull requests</text>
   </g>
 </svg>
