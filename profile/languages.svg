@@ -15,7 +15,7 @@
        nobody. Delete this comment if you would rather not be counted; the card is
        identical without it, and I will only be a little sad about it :( -->
   <title id="titleId">Vombato&#39;s languages</title>
-  <desc id="descId">JSON: 48.5%, Python: 16.4%, SQL: 10.4%, TypeScript: 5.3%, JavaScript: 5.3%, Markdown: 4.4%, Other: 9.6%. calculated analyzing all 1275 pull requests</desc>
+  <desc id="descId">JSON: 48.5%, Python: 16.5%, SQL: 10.4%, JavaScript: 5.3%, TypeScript: 5.3%, Markdown: 4.4%, Other: 9.6%. calculated analyzing all 1280 pull requests</desc>
   <style>
     :root {
       --bg: #ffffff;
@@ -39,8 +39,8 @@
       --lang-0: #292929;
       --lang-1: #3572a5;
       --lang-2: #d57f00;
-      --lang-3: #3178c6;
-      --lang-4: #a49300;
+      --lang-3: #a49300;
+      --lang-4: #3178c6;
       --lang-5: #083fa1;
       --lang-6: #8b949e;
     }
@@ -49,8 +49,8 @@
       --lang-0: #616161;
       --lang-1: #3572a5;
       --lang-2: #e38c00;
-      --lang-3: #3178c6;
-      --lang-4: #f1e05a;
+      --lang-3: #f1e05a;
+      --lang-4: #3178c6;
       --lang-5: #285ec2;
       --lang-6: #8b949e;
       }
@@ -73,7 +73,7 @@
       <g class="entry" style="animation-delay: 190ms" transform="translate(211.5, 0)">
         <circle cx="4" cy="7.5" r="4" fill="var(--lang-1)"/>
         <text class="name" x="16" y="11">Python</text>
-        <text class="share" x="199.5" y="11" text-anchor="end">16.4%</text>
+        <text class="share" x="199.5" y="11" text-anchor="end">16.5%</text>
       </g>
       <g class="entry" style="animation-delay: 260ms" transform="translate(0.0, 21)">
         <circle cx="4" cy="7.5" r="4" fill="var(--lang-2)"/>
@@ -82,12 +82,12 @@
       </g>
       <g class="entry" style="animation-delay: 330ms" transform="translate(211.5, 21)">
         <circle cx="4" cy="7.5" r="4" fill="var(--lang-3)"/>
-        <text class="name" x="16" y="11">TypeScript</text>
+        <text class="name" x="16" y="11">JavaScript</text>
         <text class="share" x="199.5" y="11" text-anchor="end">5.3%</text>
       </g>
       <g class="entry" style="animation-delay: 400ms" transform="translate(0.0, 42)">
         <circle cx="4" cy="7.5" r="4" fill="var(--lang-4)"/>
-        <text class="name" x="16" y="11">JavaScript</text>
+        <text class="name" x="16" y="11">TypeScript</text>
         <text class="share" x="199.5" y="11" text-anchor="end">5.3%</text>
       </g>
       <g class="entry" style="animation-delay: 470ms" transform="translate(211.5, 42)">
@@ -101,6 +101,6 @@
         <text class="share" x="199.5" y="11" text-anchor="end">9.6%</text>
       </g>
     </g>
-    <text class="note" x="0" y="100">calculated analyzing all 1275 pull requests</text>
+    <text class="note" x="0" y="100">calculated analyzing all 1280 pull requests</text>
   </g>
 </svg>
